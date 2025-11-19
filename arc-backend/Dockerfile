@@ -27,7 +27,7 @@ RUN pip install --upgrade pip setuptools wheel
 WORKDIR /app
 
 # Copy requirements
-COPY ./arc-backend/requirements.txt .
+COPY ./requirements.txt .
 
 # Install dependencies with fallbacks
 RUN pip install --no-cache-dir numpy==2.1.1 && \
